@@ -681,7 +681,7 @@ const ESSENTIAL_DIGNITIES: Record<number, {
     face: [[10, 5], [20, 5], [30, 5]],
   },
   [PLANET_SATURN]: {
-    domicile: [9, 6], exaltation: 6, detriment: [3, 0], fall: 3,
+    domicile: [9, 10], exaltation: 6, detriment: [3, 4], fall: 0,
     triplicity: { air: [6] },
     term: [[6, 6], [12, 6], [20, 6], [30, 6]],
     face: [[10, 6], [20, 6], [30, 6]],
